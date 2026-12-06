@@ -1,0 +1,602 @@
+[
+  {
+    "source": "https://framerusercontent.com/images/Aalm0FbWGZoNvTdJQL5q9RA.jpeg?scale-down-to=1024&width=2000&height=1333",
+    "path": "assets/images/leopard-cub.jpeg",
+    "bytes": 224115,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/Tikd0hmd5E6urfXFtPyChgKpNcA.jpg?scale-down-to=2048&width=2400&height=1800",
+    "path": "assets/images/founder-hans.jpg",
+    "bytes": 729455,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/Z95pup29sComPhaPAWkZP1KzI3M.jpg?scale-down-to=2048&width=3000&height=2003",
+    "path": "assets/images/hot-air-balloon.jpg",
+    "bytes": 763704,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/CGXpUv5NryVHAQuA6iIiw14Glg.jpg?scale-down-to=2048&width=3000&height=2002",
+    "path": "assets/images/journey-dinner.jpg",
+    "bytes": 531581,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/YKfTlzgb0Rg1FSV95KA5uCsLY.jpg?scale-down-to=2048&width=8269&height=5509",
+    "path": "assets/images/journey-villa.jpg",
+    "bytes": 736948,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/MTd95f3nyjSSPpUVblUgb6Ihq4.jpg?scale-down-to=2048&width=5829&height=3891",
+    "path": "assets/images/journey-firepit.jpg",
+    "bytes": 1056442,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/nG7snbdSE9Y1mcXq7qFTOCLu8.jpg?scale-down-to=2048&width=6000&height=4000",
+    "path": "assets/images/journey-bench.jpg",
+    "bytes": 803977,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/WB1XxxeB08yzcWmnGG1TSxL0.jpg?scale-down-to=2048&width=4200&height=2800",
+    "path": "assets/images/journey-veranda.jpg",
+    "bytes": 1042596,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/PmPDTtOgLcYm1mzn2b9J5lvENsY.jpg?scale-down-to=2048&width=5037&height=3358",
+    "path": "assets/images/journey-gorilla.jpg",
+    "bytes": 624192,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/NEDPBT9J9esRO0yhFeVHaMzt7bU.jpg?scale-down-to=2048&width=5351&height=3567",
+    "path": "assets/images/journey-oryx.jpg",
+    "bytes": 197015,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/T7rHUI6PotEkHRRWUHLzDXJssPo.jpg?scale-down-to=2048&width=6240&height=4160",
+    "path": "assets/images/journey-zebra.jpg",
+    "bytes": 993283,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/7kBmFahLCJBIgHEAAbO8ytTaojs.jpg?scale-down-to=2048&width=3000&height=2002",
+    "path": "assets/images/family-picnic.jpg",
+    "bytes": 1130593,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/IYBR5MPFeN5hrYcXQOlq40KHyc.jpg?scale-down-to=2048&width=5925&height=3955",
+    "path": "assets/images/destination-kenya.jpg",
+    "bytes": 877275,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/htFrTESjCX6OVhw7tsb3gLwW8Y.jpg?scale-down-to=2048&width=5966&height=3983",
+    "path": "assets/images/destination-botswana.jpg",
+    "bytes": 331999,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/bfS2yUzDdo0IoAHmwn95JsqthY.jpg?scale-down-to=2048&width=5760&height=3840",
+    "path": "assets/images/destination-rwanda.jpg",
+    "bytes": 667710,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/3yfHCsjcsCv1JXLy8k5e4sJq5n8.jpg?scale-down-to=2048&width=5000&height=2813",
+    "path": "assets/images/destination-tanzania.jpg",
+    "bytes": 444721,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/ZTVwgGscXEmjMkNeuJBHte0ceAU.jpg?scale-down-to=2048&width=8256&height=5504",
+    "path": "assets/images/destination-south-africa.jpg",
+    "bytes": 1040237,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/cJFKclg4TzzZQ1GE6KgNBpqAvg.jpg?scale-down-to=2048&width=5000&height=3331",
+    "path": "assets/images/destination-namibia.jpg",
+    "bytes": 727182,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/5LX1rFKKDp6GYUGmCYdfVT7Y1s.jpg?scale-down-to=2048&width=4692&height=3123",
+    "path": "assets/images/destination-zambia.jpg",
+    "bytes": 440672,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/yor9Kd0sZwse9AdNgQytse73ruY.jpg?scale-down-to=2048&width=3240&height=2160",
+    "path": "assets/images/destination-islands.jpg",
+    "bytes": 677312,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/FVExbXAL01qoQJYRatk4aYGTzgQ.jpg?scale-down-to=1024&width=3000&height=2250",
+    "path": "assets/images/private-jet.jpg",
+    "bytes": 171041,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/cogO2aq4XfkgDg7l2Mkwr2xK4.jpg?scale-down-to=1024&width=2000&height=1334",
+    "path": "assets/images/guide-wildlife.jpg",
+    "bytes": 88664,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/QHp9ZvFtyOekg7UsWCRNNnswS0.jpg?scale-down-to=2048&width=5294&height=3529",
+    "path": "assets/images/guide-family.jpg",
+    "bytes": 575351,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/JWqPciFGeJsIjeGWSYzLcT7gMY.jpg?scale-down-to=2048&width=2400&height=1600",
+    "path": "assets/images/guide-planning.jpg",
+    "bytes": 1004811,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://framerusercontent.com/images/2va3tGRGv6kA8wwn1HduI1eVsy0.png?width=1920&height=1012",
+    "path": "assets/images/hero-desktop-poster.png",
+    "bytes": 697346,
+    "contentType": "image/png"
+  },
+  {
+    "source": "https://framerusercontent.com/images/HvTjCzrkyDapE4HXYRQuAuFW74.png?width=608&height=1080",
+    "path": "assets/images/hero-mobile-poster.png",
+    "bytes": 218037,
+    "contentType": "image/png"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/prpGSrgDPlcQeVtykERPE9sziPM.mp4",
+    "path": "assets/video/hero-desktop.mp4",
+    "bytes": 10660826,
+    "contentType": "video/mp4"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/XpmonHqKIX2OSnjy2EabgMmC43Q.mp4",
+    "path": "assets/video/hero-mobile.mp4",
+    "bytes": 8264540,
+    "contentType": "video/mp4"
+  },
+  {
+    "source": "https://framerusercontent.com/images/jBnGiCF2WGrXdQNbBRjow0v6Mw.svg?width=288&height=25",
+    "path": "assets/logos/reverie-light.svg",
+    "bytes": 10777,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/48xSwZ8IsIDdNM6k5rycik1k0.svg?scale-down-to=1024&width=1360&height=120",
+    "path": "assets/logos/reverie-footer.svg",
+    "bytes": 13260,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/E0xIONvftoBFkPGPMYHwaqe2svw.svg?width=40&height=41",
+    "path": "assets/logos/arrow-prev.svg",
+    "bytes": 283,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/WDYP6YtFZucxJr7yrzsQVnMBV4.svg?width=40&height=41",
+    "path": "assets/logos/arrow-next.svg",
+    "bytes": 246,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/e7eHocMpBJfucxiO8AEeRIbpZ40.svg?width=98&height=47",
+    "path": "assets/logos/partner-ak.svg",
+    "bytes": 6794,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/npli3ynTH3r7kIFpAHNWay8EDEg.svg?width=65&height=50",
+    "path": "assets/logos/partner-andbeyond.svg",
+    "bytes": 5796,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/c2GlXRo8bLSUnnCJALDQG2fzjH0.svg?width=97&height=39",
+    "path": "assets/logos/partner-belmond.svg",
+    "bytes": 9065,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/o4a0JgX5hJv4dnXDa0v3u2egZLw.svg?width=104&height=46",
+    "path": "assets/logos/partner-cheetah-plains.svg",
+    "bytes": 6060,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/AwKqiev8NlY8ZEpqL0jdUtCXTKk.svg?width=105&height=18",
+    "path": "assets/logos/partner-cottar.svg",
+    "bytes": 5910,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/t6Pt6RCGZk6xaw9bl1D27gogDaE.svg?width=81&height=44",
+    "path": "assets/logos/partner-four-seasons.svg",
+    "bytes": 11757,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/TC3ri2CPVwOnBZO67jgN3bpXTI.svg?width=121&height=38",
+    "path": "assets/logos/partner-great-plains.svg",
+    "bytes": 164368,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/jDgr5PDI97qSYbzbFOTvsprM.svg?width=81&height=30",
+    "path": "assets/logos/partner-more.svg",
+    "bytes": 5916,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/uUiJQWnPsWeoIKefQTWHM3SjXpQ.svg?width=138&height=24",
+    "path": "assets/logos/partner-natural-selection.svg",
+    "bytes": 45025,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/gM2s3DLC9WcTUnoPYlMffKKtnsc.svg?width=96&height=24",
+    "path": "assets/logos/partner-one-only.svg",
+    "bytes": 4921,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/7fIBYWH7ptbJtNuBBsPi8Erk.svg?width=102&height=51",
+    "path": "assets/logos/partner-royal-portfolio.svg",
+    "bytes": 9217,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/8Iz8iAPSEhSa34V5Na9JphQJPpk.svg?width=137&height=32",
+    "path": "assets/logos/partner-safari-collection.svg",
+    "bytes": 25611,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/g3QI9ivrODXRC2ev6JWeqPLHD0.svg?width=78&height=37",
+    "path": "assets/logos/partner-singita.svg",
+    "bytes": 4124,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/VN5mf3efh9lzvc2ALMFkqttDE0.svg?width=159&height=26",
+    "path": "assets/logos/partner-tcs.svg",
+    "bytes": 2843,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/5ruYGmrbfOqR8kRjVhCXbjfELcw.svg?width=58&height=42",
+    "path": "assets/logos/partner-tswalu.svg",
+    "bytes": 4188,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/images/5R0gansyFJ7rcYpxqRivHQlRrQ.svg?width=63&height=56",
+    "path": "assets/logos/partner-wilderness.svg",
+    "bytes": 9750,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/pvjCMjMEUwNeb3E81NFKvOzSqJE.woff2",
+    "path": "assets/fonts/font-00.woff2",
+    "bytes": 34816,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/1bIBY6ZicWkt75Ur89V9MV0lg.woff2",
+    "path": "assets/fonts/font-01.woff2",
+    "bytes": 35688,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/E7NT7OKE4dhDFSJzDTwTGJfBWvg.woff2",
+    "path": "assets/fonts/font-02.woff2",
+    "bytes": 48124,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/YX7RBlqCxHnoHV69sdnqGrNKNqk.woff2",
+    "path": "assets/fonts/font-03.woff2",
+    "bytes": 48132,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/8TmofgdV661YsXvJNFKtV2SctI.woff2",
+    "path": "assets/fonts/font-04.woff2",
+    "bytes": 49320,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/rdumtp8EG4wyXEQUXgQJsApPI.woff2",
+    "path": "assets/fonts/font-05.woff2",
+    "bytes": 49608,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/MDQtGaIAJr2VfO1KBvtrGbRRU.woff2",
+    "path": "assets/fonts/font-06.woff2",
+    "bytes": 47920,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/Ml5YdxLwsCRqmN9FGRm5d77gY.woff",
+    "path": "assets/fonts/font-07.woff",
+    "bytes": 42204,
+    "contentType": "font/woff"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/Hot4NnXZIMyRYWiucNU6v25Mlc4.woff",
+    "path": "assets/fonts/font-08.woff",
+    "bytes": 53540,
+    "contentType": "font/woff"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/n9Vhq2sZQxG7bR7IK2xHSs4VGs.woff",
+    "path": "assets/fonts/font-09.woff",
+    "bytes": 53492,
+    "contentType": "font/woff"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2",
+    "path": "assets/fonts/font-10.woff2",
+    "bytes": 8896,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2",
+    "path": "assets/fonts/font-11.woff2",
+    "bytes": 7116,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2",
+    "path": "assets/fonts/font-12.woff2",
+    "bytes": 4504,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2",
+    "path": "assets/fonts/font-13.woff2",
+    "bytes": 6652,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2",
+    "path": "assets/fonts/font-14.woff2",
+    "bytes": 25348,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+    "path": "assets/fonts/font-15.woff2",
+    "bytes": 27380,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2",
+    "path": "assets/fonts/font-16.woff2",
+    "bytes": 4168,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2",
+    "path": "assets/fonts/font-17.woff2",
+    "bytes": 8892,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2",
+    "path": "assets/fonts/font-18.woff2",
+    "bytes": 7080,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2",
+    "path": "assets/fonts/font-19.woff2",
+    "bytes": 4628,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2",
+    "path": "assets/fonts/font-20.woff2",
+    "bytes": 6672,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2",
+    "path": "assets/fonts/font-21.woff2",
+    "bytes": 26076,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2",
+    "path": "assets/fonts/font-22.woff2",
+    "bytes": 27900,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2",
+    "path": "assets/fonts/font-23.woff2",
+    "bytes": 4268,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2",
+    "path": "assets/fonts/font-24.woff2",
+    "bytes": 9564,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2",
+    "path": "assets/fonts/font-25.woff2",
+    "bytes": 7556,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2",
+    "path": "assets/fonts/font-26.woff2",
+    "bytes": 4960,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2",
+    "path": "assets/fonts/font-27.woff2",
+    "bytes": 7360,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2",
+    "path": "assets/fonts/font-28.woff2",
+    "bytes": 27736,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/ia3uin3hQWqDrVloC1zEtYHWw.woff2",
+    "path": "assets/fonts/font-29.woff2",
+    "bytes": 30368,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/2A4Xx7CngadFGlVV4xrO06OBHY.woff2",
+    "path": "assets/fonts/font-30.woff2",
+    "bytes": 4236,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2",
+    "path": "assets/fonts/font-31.woff2",
+    "bytes": 9500,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/867QObYax8ANsfX4TGEVU9YiCM.woff2",
+    "path": "assets/fonts/font-32.woff2",
+    "bytes": 7408,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2",
+    "path": "assets/fonts/font-33.woff2",
+    "bytes": 4756,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2",
+    "path": "assets/fonts/font-34.woff2",
+    "bytes": 7228,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/DOfvtmE1UplCq161m6Hj8CSQYg.woff2",
+    "path": "assets/fonts/font-35.woff2",
+    "bytes": 26696,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/pKRFNWFoZl77qYCAIp84lN1h944.woff2",
+    "path": "assets/fonts/font-36.woff2",
+    "bytes": 29380,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2",
+    "path": "assets/fonts/font-37.woff2",
+    "bytes": 4052,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/mkY5Sgyq51ik0AMrSBwhm9DJg.woff2",
+    "path": "assets/fonts/font-38.woff2",
+    "bytes": 8716,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/X5hj6qzcHUYv7h1390c8Rhm6550.woff2",
+    "path": "assets/fonts/font-39.woff2",
+    "bytes": 6984,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/gQhNpS3tN86g8RcVKYUUaKt2oMQ.woff2",
+    "path": "assets/fonts/font-40.woff2",
+    "bytes": 4528,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/cugnVhSraaRyANCaUtI5FV17wk.woff2",
+    "path": "assets/fonts/font-41.woff2",
+    "bytes": 6572,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/5HcVoGak8k5agFJSaKa4floXVu0.woff2",
+    "path": "assets/fonts/font-42.woff2",
+    "bytes": 25276,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/rZ5DdENNqIdFTIyQQiP5isO7M.woff2",
+    "path": "assets/fonts/font-43.woff2",
+    "bytes": 27436,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/P2Bw01CtL0b9wqygO0sSVogWbo.woff2",
+    "path": "assets/fonts/font-44.woff2",
+    "bytes": 4168,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/05KsVHGDmqXSBXM4yRZ65P8i0s.woff2",
+    "path": "assets/fonts/font-45.woff2",
+    "bytes": 9444,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/ky8ovPukK4dJ1Pxq74qGhOqCYI.woff2",
+    "path": "assets/fonts/font-46.woff2",
+    "bytes": 7376,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/vvNSqIj42qeQ2bvCRBIWKHscrc.woff2",
+    "path": "assets/fonts/font-47.woff2",
+    "bytes": 4828,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/3ZmXbBKToJifDV9gwcifVd1tEY.woff2",
+    "path": "assets/fonts/font-48.woff2",
+    "bytes": 7208,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/FNfhX3dt4ChuLJq2PwdlxHO7PU.woff2",
+    "path": "assets/fonts/font-49.woff2",
+    "bytes": 27036,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/gcnfba68tfm7qAyrWRCf9r34jg.woff2",
+    "path": "assets/fonts/font-50.woff2",
+    "bytes": 29692,
+    "contentType": "font/woff2"
+  },
+  {
+    "source": "https://framerusercontent.com/assets/efTfQcBJ53kM2pB1hezSZ3RDUFs.woff2",
+    "path": "assets/fonts/font-51.woff2",
+    "bytes": 4172,
+    "contentType": "font/woff2"
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "technology": {
+    "scripts": 0,
+    "frameworks": 0,
+    "iframes": 0
+  },
+  "widths": [
+    {
+      "width": 390,
+      "reference": {
+        "width": 390,
+        "height": 18309
+      },
+      "clone": {
+        "width": 390,
+        "height": 18426
+      },
+      "diffPercent": 49.2161,
+      "title": "Luxury African Safaris | Reverie Safaris",
+      "jsScriptCount": 0,
+      "imageCount": 46,
+      "missingImages": [],
+      "fontChecks": {
+        "pp": true,
+        "gt": true,
+        "inter": true
+      },
+      "bodyHeight": 18426,
+      "failedRequests": []
+    },
+    {
+      "width": 810,
+      "reference": {
+        "width": 810,
+        "height": 16151
+      },
+      "clone": {
+        "width": 939,
+        "height": 16098
+      },
+      "diffPercent": 47.3828,
+      "title": "Luxury African Safaris | Reverie Safaris",
+      "jsScriptCount": 0,
+      "imageCount": 46,
+      "missingImages": [],
+      "fontChecks": {
+        "pp": true,
+        "gt": true,
+        "inter": true
+      },
+      "bodyHeight": 16098,
+      "failedRequests": []
+    },
+    {
+      "width": 1200,
+      "reference": {
+        "width": 1200,
+        "height": 16982
+      },
+      "clone": {
+        "width": 1211,
+        "height": 16903
+      },
+      "diffPercent": 41.8383,
+      "title": "Luxury African Safaris | Reverie Safaris",
+      "jsScriptCount": 0,
+      "imageCount": 46,
+      "missingImages": [],
+      "fontChecks": {
+        "pp": true,
+        "gt": true,
+        "inter": true
+      },
+      "bodyHeight": 16903,
+      "failedRequests": []
+    },
+    {
+      "width": 1440,
+      "reference": {
+        "width": 1440,
+        "height": 16244
+      },
+      "clone": {
+        "width": 1440,
+        "height": 16136
+      },
+      "diffPercent": 40.8055,
+      "title": "Luxury African Safaris | Reverie Safaris",
+      "jsScriptCount": 0,
+      "imageCount": 46,
+      "missingImages": [],
+      "fontChecks": {
+        "pp": true,
+        "gt": true,
+        "inter": true
+      },
+      "bodyHeight": 16136,
+      "failedRequests": []
+    },
+    {
+      "width": 1920,
+      "reference": {
+        "width": 1920,
+        "height": 16565
+      },
+      "clone": {
+        "width": 1920,
+        "height": 16469
+      },
+      "diffPercent": 38.1255,
+      "title": "Luxury African Safaris | Reverie Safaris",
+      "jsScriptCount": 0,
+      "imageCount": 46,
+      "missingImages": [],
+      "fontChecks": {
+        "pp": true,
+        "gt": true,
+        "inter": true
+      },
+      "bodyHeight": 16469,
+      "failedRequests": []
+    },
+    {
+      "width": 2560,
+      "reference": {
+        "width": 2560,
+        "height": 16992
+      },
+      "clone": {
+        "width": 2560,
+        "height": 16469
+      },
+      "diffPercent": 43.5693,
+      "title": "Luxury African Safaris | Reverie Safaris",
+      "jsScriptCount": 0,
+      "imageCount": 46,
+      "missingImages": [],
+      "fontChecks": {
+        "pp": true,
+        "gt": true,
+        "inter": true
+      },
+      "bodyHeight": 16469,
+      "failedRequests": [
+        {
+          "url": "file:///home/abenu/Downloads/dotfile/hometownweb/html-css-only/assets/video/hero-mobile.mp4",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "interactions": {
+    "menuOpened": true,
+    "anchorWorked": true,
+    "radioWorked": true,
+    "nativeEmailValidation": true,
+    "validEmailAccepted": true
+  }
+}
